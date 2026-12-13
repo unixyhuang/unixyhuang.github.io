@@ -16,7 +16,11 @@ social: true
 ---
 
 ### 👨🏻‍🎓 Biography
-My name is **Xinyu Huang** (you can also call me **Unixy** for convenience), and I am currently working towards my PhD degree (Year 3) in Computer Science at [The Hong Kong Polytechnic University](https://www.polyu.edu.hk/comp/), advised by [Prof. Yuanqing Zheng](https://www4.comp.polyu.edu.hk/~csyqzheng/). Previously, I received my BEng degree from [University of Electronic Science and Technology of China](https://en.uestc.edu.cn/) in 2023.
+My name is **Xinyu Huang** (you can also call me **Unixy** for convenience), and I am currently working towards my PhD degree (Year 3) in Computer Science at [The Hong Kong Polytechnic University](https://www.polyu.edu.hk/comp/), advised by [Prof. Yuanqing Zheng](https://www4.comp.polyu.edu.hk/~csyqzheng/). Previously, I received my BEng degree from [University of Electronic Science and Technology of China](https://en.uestc.edu.cn/) in 2023. A quick look at my maintained resources:
+
+- [PolyU PhD Guide](https://comp-polyu.gitbook.io/polyu-survival)
+- [Yuchelin Food Recommendation](https://docs.google.com/spreadsheets/d/1PXieUW0d0U9OZocZAMg4DhcoirnPI7y-/edit?usp=sharing&ouid=111401837187917554364&rtpof=true&sd=true)
+- [WeChat Official Account](https://mp.weixin.qq.com/s/OvkhigdksSSisuHEfTfh0w)
 
 
 
