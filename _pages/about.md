@@ -21,7 +21,7 @@ My name is **Xinyu Huang**, and I am currently working towards my PhD degree in 
 
 
 ### 🤓 Research Interests
-My current research primarily focuses on secure and efficient embodied AI. Specifically:
+My current research focuses on secure and efficient embodied AI:
 
 - Security: How to ensure the automation of embodied AI remains secure for humans or surroundings?
 - Efficiency: How to obtain efficient embodied services regarding time and resource constraints?
