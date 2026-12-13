@@ -16,17 +16,15 @@ social: true
 ---
 
 ### 👨🏻‍🎓 Biography
-My name is **Xinyu Huang**, and I am currently working towards my PhD degree in Computer Science at [The Hong Kong Polytechnic University](https://www.polyu.edu.hk/comp/), advised by [Prof. Yuanqing Zheng](https://www4.comp.polyu.edu.hk/~csyqzheng/). My research focuses on building trustworthy and efficient mobile AI systems. Previously, I received my BEng degree from [University of Electronic Science and Technology of China](https://en.uestc.edu.cn/) in 2023.
+My name is **Xinyu Huang**, and I am currently working towards my PhD degree in Computer Science at [The Hong Kong Polytechnic University](https://www.polyu.edu.hk/comp/), advised by [Prof. Yuanqing Zheng](https://www4.comp.polyu.edu.hk/~csyqzheng/). Previously, I received my BEng degree from [University of Electronic Science and Technology of China](https://en.uestc.edu.cn/) in 2023.
 
 
 
 ### 🤓 Research Interests
-My current research interests include, but are not limited to:
+My current research primarily focuses on secure and efficient embodied AI. Specifically:
 
-- Agentic System
-- Embodied AI & Robotics
-- AI Security
-- AI Efficiency
+- Security: How to ensure the automation of embodied AI remains safe and secure for humans or physical environments?
+- Efficiency: How to obtain efficient embodied services regarding time and resource constraints on edge devices?
 
 
 
