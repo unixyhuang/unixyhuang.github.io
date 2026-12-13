@@ -27,8 +27,8 @@ My name is **Xinyu Huang** (you can also call me **Unixy** for convenience), and
 ### 🤓 Research Interests
 My current research focuses on secure and efficient embodied AI:
 
-- Security: How to ensure the automation of embodied AI remains secure for humans or surroundings?
-- Efficiency: How to obtain efficient embodied services regarding time and resource constraints?
+- Security: How to ensure the automation of embodied AI remains secure for humans and surroundings?
+- Efficiency: How to obtain efficient embodied AI services regarding time and resource constraints?
 
 
 
